@@ -18,6 +18,12 @@ Thanks for contributing! This repo is security-sensitive by design: it influence
 2. Fill out the PR checklist (template will appear automatically).
 3. Maintainers will review. Security posture must not regress.
 
+## Publishing this template
+If you fork or publish this repo as a template:
+- Update the security report URL in `.github/ISSUE_TEMPLATE/config.yml` to your repo's Security tab.
+- Update `.github/CODEOWNERS` with your maintainer handles (or remove if not using CODEOWNERS).
+- Ensure GitHub Private Vulnerability Reporting is enabled in repo Settings → Security.
+
 ## Style
 - Markdown: clear headings, short paragraphs, checklists where helpful
 - Prefer “MUST/SHOULD/MAY” language for enforceable rules

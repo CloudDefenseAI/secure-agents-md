@@ -1,4 +1,5 @@
-# Require review from maintainers for security-sensitive files
+# Require review from maintainers for security-sensitive files.
+# When forking, replace with your maintainer handles or remove CODEOWNERS.
 /AGENTS.md                 @varendra007
 /SECURITY.md               @varendra007
 /.github/workflows/        @varendra007

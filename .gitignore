@@ -1,0 +1,19 @@
+# OS and editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Local / generated (no secrets)
+.env
+.env.*
+!.env.example
+*.log
+results.sarif
+
+# Optional: uncomment if you add tooling
+# node_modules/
+# __pycache__/
+# .venv/
+# venv/
