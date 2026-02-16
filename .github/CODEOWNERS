@@ -1,0 +1,5 @@
+# Require review from maintainers for security-sensitive files
+/AGENTS.md                 @varendra007
+/SECURITY.md               @varendra007
+/.github/workflows/        @varendra007
+/docs/                     @varendra007
