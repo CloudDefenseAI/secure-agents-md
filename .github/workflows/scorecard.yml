@@ -2,7 +2,7 @@ name: Scorecard analysis
 
 on:
   push:
-    branches: [ "main" ]
+    branches: [ "main", "master" ]
   schedule:
     # Weekly on Saturdays
     - cron: "30 1 * * 6"
