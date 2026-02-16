@@ -7,7 +7,7 @@ We support the latest release on the default branch. Security fixes may be backp
 Please use **GitHub Private Vulnerability Reporting** (Security → “Report a vulnerability”) if enabled.
 
 If private reporting is not available, contact the maintainers privately:
-- Security contact: **<INSERT SECURITY EMAIL OR CONTACT METHOD>**
+- Security contact: **developer@clouddefense.ai**
 
 ## What to include
 - Impact summary (what can an attacker do?)
